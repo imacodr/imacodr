@@ -7,6 +7,7 @@ software engineer, product designer, and music producer. I build creative, immer
 **Software Development** undergraduate at ***<img src="ulogoemoji.png" alt="" height="50px" align="center"> The University of Utah***
 
 **currently building**
+- [Motif Labs](https://motiflabs.xyz) - software development & music production studio
 - [Moondeck](https://moondeck.io) — teams of AI agents that plan, build, and review code in parallel, on your own machine
 - [Memoria](https://runmemoria.com) — live dashboards for high-volume school events
 
